@@ -23,7 +23,7 @@
 
 1. **Clone the repository:**
     ```bash
-    git clone https://github.com/safespaceai/safespaceai.git
+    git clone https://github.com/Autokade/Safespace-AI.git
     cd safespaceai
     ```
 

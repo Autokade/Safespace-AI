@@ -10,24 +10,14 @@ gsap.registerPlugin(ScrollTrigger)
 
 const contributors = [
   {
-    name: "Devansh Wadhwani",
-    role: "Machine Learning and Backend Developer",
-    github: "De-Coder05",
-    linkedin: "devansh-wadhwani",
+    name: "Autokade",
+    role: "Developer",
+    github: "Autokade",
+    linkedin: "",
     gradient: "from-blue-600 to-indigo-600",
-    initials: "DW",
-    img: "Devansh.png",
-    expertise: ["Machine Learning", "Backend Development", "AI Models"]
-  },
-  {
-    name: "Shreya Giri",
-    role: "Frontend Developer & Researcher",
-    github: "shreyagiri",
-    linkedin: "shreya-giri",
-    gradient: "from-purple-600 to-pink-600",
-    initials: "SG",
-    img: "Shreya.jpg",
-    expertise: ["Frontend Development", "React", "Research"]
+    initials: "AK",
+    img: "https://github.com/Autokade.png",
+    expertise: ["Machine Learning", "Backend Development", "Frontend Development"]
   },
 ];
 
@@ -103,8 +93,8 @@ export default function ContributorsSection() {
 
         {/* Contributors Grid */}
         <div className="contributors-grid mb-16">
-          {/* Two Contributors */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
+          {/* Contributor */}
+          <div className="grid grid-cols-1 gap-6 md:gap-8 max-w-sm mx-auto">
             {contributors.map((contributor, index) => (
               <ContributorCard key={index} contributor={contributor} />
             ))}
@@ -170,7 +160,7 @@ function ContributorCard({ contributor }) {
           </div>
 
           {/* Social Links */}
-          {contributor.linkedin && contributor.github && (
+          {(contributor.linkedin || contributor.github) && (
             <div className="flex justify-center gap-3">
               {contributor.linkedin && (
                 <a

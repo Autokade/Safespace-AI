@@ -335,7 +335,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👥 Authors
 
-- **SafeSpace Team** - *Initial work*
+- **[Autokade](https://github.com/Autokade)**
 
 ## 🙏 Acknowledgments
 
